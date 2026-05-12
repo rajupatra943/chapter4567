@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}People{% endblock %}
+
+{% block content %}
+  <h1>People</h1>
+  <p>Browse the members who can use this site.</p>
+  <div id="people-list">
+    {% for profile in profiles %}
+      <div class="user">
+        {% if profile.photo %}
+          <img src="{{ profile.photo.url }}" alt="{{ profile.user.username }}">
+        {% else %}
+          <div class="profile-placeholder">
+            {{ profile.user.username|first|upper }}
+          </div>
+        {% endif %}
+        <div class="info">
+          {{ profile.user.get_full_name|default:profile.user.username }}
+          <br>
+          <span class="username">@{{ profile.user.username }}</span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% endblock %}

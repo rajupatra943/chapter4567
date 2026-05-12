@@ -1,0 +1,115 @@
+.image {
+    margin: 0 10px 10px 0;
+    float: left;
+    width: 300px;
+    background: #f4f4f4;
+    border: 1px solid #eee;
+    display: inline-block;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.image .info {
+    padding: 10px;
+    background: #fff;
+}
+
+.image .title {
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.image .title:hover {
+    color: #12c064;
+}
+
+.image-detail {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+.image-info {
+    margin: 20px 0;
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.image-info .count {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.image-info .total {
+    color: #12c064;
+    font-size: 18px;
+}
+
+.image-likes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.image-likes > div {
+    text-align: center;
+}
+
+.image-likes img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #12c064;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.image-likes p {
+    font-size: 12px;
+    color: #333;
+    word-wrap: break-word;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #12c064;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    border: 1px solid #0a9648;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.button:hover {
+    background: #0a9648;
+}
+
+.button.like {
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-right: 0;
+}
+
+.image-preview {
+    max-width: 400px;
+    margin: 20px 0;
+    border: 1px solid #ddd;
+    padding: 5px;
+}

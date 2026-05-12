@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Images{% endblock %}
+
+{% block content %}
+  <h1>Images</h1>
+  <p>Profile photos uploaded by members are shown here.</p>
+  {% if profiles %}
+    <div id="image-list">
+      {% for profile in profiles %}
+        <div class="image">
+          <img src="{{ profile.photo.url }}" alt="{{ profile.user.username }}">
+          <div class="info">
+            <a href="{% url "people" %}">
+              {{ profile.user.get_full_name|default:profile.user.username }}
+            </a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No images have been uploaded yet. You can <a href="{% url "edit" %}">add a profile photo</a>.</p>
+  {% endif %}
+{% endblock %}
