@@ -40,11 +40,12 @@ SECRET_KEY = 'django-insecure-c$(l2bi(@fug^yy9i5^esb!2zd=@@5hds6xr&=(82%%bgt6=n=
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['mysite.com', 'localhost', '127.0.0.1', '[::1]']
+ALLOWED_HOSTS = ['mysite.com', 'localhost', '127.0.0.1', '[::1]', 'rajuabc.pythonanywhere.com']
 CSRF_TRUSTED_ORIGINS = [
     'https://mysite.com:8000',
     'https://localhost:8000',
     'https://127.0.0.1:8000',
+    'https://rajuabc.pythonanywhere.com',
 ]
 
 
@@ -145,6 +146,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
